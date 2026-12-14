@@ -10,7 +10,7 @@ Running agentic AI (like [Claude Code](https://claude.com/product/claude-code), 
 
     brew install multipass
 
-This would be different for Windows or Linux. Once it is installed, you can start the GUI if you want, or just use the commandline interface to spin up VMs. Here is how to start a basic VM for Claude to work in:
+This would be different for Windows or Linux, just follow the [Multipass documentation](https://canonical.com/multipass/docs/stable/how-to-guides/install-multipass/). Once it is installed, you can start the GUI if you want, or just use the commandline interface to spin up VMs. Here is how to start a basic VM for Claude to work in:
 
     multipass launch --name claude-sandbox --disk 20G --memory 4G
 
