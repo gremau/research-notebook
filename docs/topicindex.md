@@ -1,4 +1,4 @@
-# Active research projects
+# Project index (out-of-date)
 
 Each research project has its own directory. Within these
 project directories there are overview pages, methods pages (usually
