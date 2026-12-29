@@ -1,6 +1,6 @@
-FIXME
-
-# Western U.S. montane soil carbon cycling
+---
+title: Western U.S. montane soil carbon cycling
+---
 
 Soil samples are collected from montane and subalpine forests around the
 U.S. along with descriptive information about that forest.
