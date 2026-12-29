@@ -1,4 +1,6 @@
-# Multilevel models
+---
+title: Multilevel models
+---
 
 These are models for grouped data in which datapoints may be correlated,
 and there is a need to treat variance differently among the groups. They

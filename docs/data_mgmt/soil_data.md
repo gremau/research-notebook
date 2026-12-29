@@ -1,4 +1,6 @@
-# Soil data sources
+---
+title: Soil data sources
+---
 
 ## Coterminous U.S.
 

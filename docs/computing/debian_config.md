@@ -1,5 +1,6 @@
-DebianConf.markdown
-===================
+---
+title: Debian linux configuration
+---
 
 This documents my maintenance routines and personal configurations of Debian and other software for my Debian laptop. Useful web documents are listed in each section, and additional information is available in the main reference and other support documents.
 

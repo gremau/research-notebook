@@ -1,4 +1,6 @@
-# Soil sample prep for EA-IRMS analysis
+---
+title: Soil sample prep for EA-IRMS analysis
+---
 
 This procedure describes the grinding and loading procedure for soils to
 be run in an EA-IRMS (Elemental Analyzer coupled to an Isotope Ratio

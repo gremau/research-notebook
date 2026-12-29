@@ -1,4 +1,6 @@
-# Leaf Area Index
+---
+title: Leaf Area Index
+---
 
 There are many different methods for measuring and estimating Leaf Area Index. Other vegetation coverage and biomass indices, such as canopy transmissivity or Plant Area Index are similar to or can be related to LAI. See the [wikipedia page](https://en.wikipedia.org/wiki/Leaf_area_index) for additional details. This is about some fairly easy methods to get at LAI (or similar measures) using digital images.
 

@@ -1,4 +1,6 @@
-# Laboratory mounting of tree cores
+---
+title: Laboratory mounting of tree cores
+---
 
 - Reassemble the core on a sheet of white paper, making sure that the edges slot together.
 - Mount the core to a piece of heavy, corrugated cardboard. 

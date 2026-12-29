@@ -1,4 +1,6 @@
-# Integration
+---
+title: Integration
+---
 
 Need to calculate the area under a curve or data series? Here are some
 ways to do it.

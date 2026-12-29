@@ -1,4 +1,6 @@
-# LaTeX notes
+---
+title: LaTeX notes
+---
 
 Notes for using Tex and related things like Latex. In practice I access latex through `pandoc` commands.
 

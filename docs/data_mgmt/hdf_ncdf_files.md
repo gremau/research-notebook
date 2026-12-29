@@ -1,4 +1,6 @@
-# Using HDF and NetCDF files
+---
+title: Using HDF and NetCDF files
+---
 
 ## HDF-EOS files
 

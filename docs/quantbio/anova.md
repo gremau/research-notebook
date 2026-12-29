@@ -1,4 +1,6 @@
-# Analysis of Variance (ANOVA)
+---
+title: Analysis of Variance (ANOVA)
+---
 
  **General resources**
 

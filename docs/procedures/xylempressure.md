@@ -1,4 +1,6 @@
-# Measuring Xylem Water Potential
+---
+title: Measuring Xylem Water Potential
+---
 
 Measurements of xylem water potentials can be made during the growing
 season in an effort to understand the seasonal pattern of soil moisture

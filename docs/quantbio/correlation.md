@@ -1,4 +1,6 @@
-# Correlation
+---
+title: Correlation
+---
 
 Data analysis often calls for testing whether two or more sets of
 numbers are related in some way (see

@@ -1,4 +1,6 @@
-# Century Soil Model
+---
+title: Century Soil Model
+---
 
 The [CENTURY model](https://www.nrel.colostate.edu/projects/century/) is an ecosystem model used to simulate carbon and nutrient dynamics (N, S, P) for different types of ecosystems including grasslands, agricultural lands, forests and savannas. 
 

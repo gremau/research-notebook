@@ -1,4 +1,6 @@
-# R notes
+---
+title: R notes
+---
 
 ## Installing and updating
 
@@ -44,7 +46,7 @@ Then starting R and running `IRkernel::installspec()`. Do this for any environme
 
 ## Compiling packages in MacOS/Homebrew
 
-Its common for R to lose track of compilers or miscellaneous system files needed to build packages when using MacOS and Homebrew, especially when the source formula for `R` was installed. To fix compile errors you may be needed to point `R` to the Homebrew-installed compiler files as shown [here](https://stackoverflow.com/a/79760552). Installing the `r-app` cask, instead of the formula (just called `r`) should help since it uses already-compiled packages.
+Its common for R to lose track of compilers or miscellaneous system files needed to build packages when using MacOS and Homebrew, especially when the source formula for `R` was installed. To fix compile errors you may be needed to point `R` to the Homebrew-installed compiler files as shown [here](https://stackoverflow.com/a/79760552). Installing the `r-app` cask, instead of the formula (just called `r`) should help since it uses precompiled packages.
 
 It might also be advisable to use the recommended `R` binary download method on <https://r-project.org>.
 

@@ -1,4 +1,6 @@
-# Math and statistics toolboxes
+---
+title: Math and statistics toolboxes
+---
 
 A variety of computation tools for doing math and statistics in data
 analysis.

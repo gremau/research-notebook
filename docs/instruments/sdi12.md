@@ -1,4 +1,6 @@
-# Using SDI12 sensors
+---
+title: Using SDI12 sensors
+---
 
 ## General
 

@@ -1,4 +1,7 @@
-# Migrating from Dokuwiki to markdown pages
+---
+title: Dokuwiki to markdown migration
+description: Migrating from Dokuwiki to markdown pages
+---
 
 I am in the process of migrating my old wiki from a Dokuwiki installation to a collection of markdown pages that I can maintain with git and some web tools (GitHub, ReadtheDocs, etc).
 

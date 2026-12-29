@@ -1,6 +1,8 @@
-From Janet Hurley - last modified 090610
+---
+title: Preparation procedures for 14C analysis of Cocaine
+---
 
-# Preparation procedures for 14C analysis of Cocaine
+From Janet Hurley - last modified 090610
 
 ### NOTE - recent changes to procedure
 

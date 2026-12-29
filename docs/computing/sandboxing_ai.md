@@ -1,4 +1,6 @@
-# Sandboxing AI agents
+---
+title: Sandboxing AI agents
+---
 
 Running agentic AI (like [Claude Code](https://claude.com/product/claude-code), for example) on your local machine seems a little risky since the agent could conceivably gain access to private data, system files, etc. There are a few options to confine the AI agent to a "sandbox," which could be something like a Docker container or virtual machine (VM). A virtual machine is a little more isolated from the local system (referred to as the "host"), so that is what I usually use. 
 

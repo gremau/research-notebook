@@ -1,4 +1,6 @@
-# Vaisala GMP 252 CO~2~ probe
+---
+title: Vaisala GMP 252 CO~2~ probe
+---
 
 ## General
 

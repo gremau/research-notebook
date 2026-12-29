@@ -1,4 +1,6 @@
-# Hemispherical canopy photos
+---
+title: Hemispherical canopy photos
+---
 
 Hemispherical photos can be used to calculate a number of important
 parameters about a forest canopy: canopy area, canopy radiation

@@ -1,4 +1,6 @@
-# Text files
+---
+title: Text files
+---
 
 Text files are perhaps the simplest and most interoperable format for
 storing and exchanging data. Here are some tips and utilities for

@@ -1,4 +1,6 @@
-# IPython
+---
+title: IPython notes
+---
 
 Assorted notes on using the ipython interactive shell. Official
 documentation is at <http://ipython.org>.

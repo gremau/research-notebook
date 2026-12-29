@@ -1,4 +1,6 @@
-# Setting up a VM
+---
+title: Setting up a VM
+---
 
 I commonly do development projects, particularly application-level development like web or database apps, inside a virtual machine (VM). This lets me install and configure software components at the OS level, then any necessary code to glue it together, without messing up my laptop environment. Its also easier to deploy an application from a virtual machine like this. I generally use [Multipass](https://multipass.run/) to create very minimal Ubuntu Linux VMs, and then develop from there. This usally means installing R, a Python environment, and possibly PostgreSQL, NginX, or other things necessary for the use-case. You can use an AI agent (like [Claude Code](https://claude.com/product/claude-code)) to help build this out, but that consumes a lot of tokens as the agent figures out what is available in the VM and installs everything. So, if you already know what tools you want to use, it makes sense have a basic installation of those ready to go before you or the agent start writing code.
 

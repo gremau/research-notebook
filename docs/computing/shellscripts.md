@@ -1,4 +1,6 @@
-# Shell scripting notes
+---
+title: Shell scripting notes
+---
 
 Notes on using the Unix shell (bash, zsh, et. al) to manipulate files,
 text, etc.

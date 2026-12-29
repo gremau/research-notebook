@@ -1,4 +1,6 @@
-# Time series analysis
+---
+title: Time series analysis
+---
 
 Time series analysis is applied to data coming from a dynamical system,
 ie, where a variable changes over time. The goal is to understand the

@@ -1,4 +1,6 @@
-# Geospatial data tools
+---
+title: Geospatial data tools
+---
 
 This page is a placeholder for procedures that involve geospatial data.
 There are a few links. That is all.

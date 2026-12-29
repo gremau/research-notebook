@@ -1,4 +1,6 @@
-# MsTMIP
+---
+title: MsTMIP
+---
 
 This is a global reanalysis product of a large number of terrestrial biome models.
 

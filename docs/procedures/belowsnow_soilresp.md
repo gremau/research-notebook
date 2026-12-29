@@ -1,4 +1,6 @@
-# Below-snow soil respiration
+---
+title: Below-snow soil respiration
+---
 
 Wintertime soil CO~2~ fluxes are measured below a snowpack using a
 diffusional measuremnt. Gas from the soil-snow interface is collected

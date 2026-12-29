@@ -1,0 +1,11 @@
+nav:
+  - index.md
+  - topicindex.md
+  - Data management: data_mgmt
+  - Field & lab procedures: procedures
+  - Instrumentation: instruments
+  - Research projects: research_current
+  - Software & computing: computing
+  - Quantitative methods: quantbio
+  - Archived research: research_archive
+  - "*"        # everything not listed above

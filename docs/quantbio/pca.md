@@ -1,4 +1,6 @@
-# Principal components analysis
+---
+title: Principal components analysis
+---
 
 * Excellent for high-dimensional (multivariate) datasets that exhibit some collinearity. 
 * Most useful for hypothesis generation, not hypothesis testing.

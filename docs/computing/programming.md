@@ -1,4 +1,6 @@
-# Computer programming
+---
+title: General programming notes
+---
 
 This page collects info and links (to this site or others) useful in computer programming and software development, including resources for various languages, editors, or testing tools, and notes/tips for using them effectively. These resources lean towards data science and data analysis applications.
 

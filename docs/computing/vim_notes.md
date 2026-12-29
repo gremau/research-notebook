@@ -1,4 +1,6 @@
-# Vim
+---
+title: Vim
+---
 
 Notes on using Vim effectively.
 

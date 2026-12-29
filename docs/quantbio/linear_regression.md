@@ -1,4 +1,6 @@
-# Linear Regression
+---
+title: Linear Regression
+---
 
 Bivariate (simple) and multiple regression models.
 

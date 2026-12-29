@@ -1,4 +1,6 @@
-# Handheld soil respiration measurements
+---
+title: Handheld soil respiration measurements
+---
 
 Growing season soil CO~2~ fluxes are measured at respiration collars
 using the [Li-Cor 6400](../instruments/li-6400.md) and a handheld

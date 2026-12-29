@@ -1,4 +1,6 @@
-# EA-IRMS analysis at SIRFER (U of U)
+---
+title: EA-IRMS analysis at SIRFER (U of U)
+---
 
 This protocol was adapted from Brad Erkkila's and Abby Howell-Dinger's
 descriptions of how to run samples on the EA-IRMS systems at the

@@ -1,4 +1,6 @@
-# Workflow for data analysis (Greg)
+---
+title: Workflow for data analysis (Greg)
+---
 
 Greg's notes on how data moves from collection, to the filesystem, then
 through the data analysis process.

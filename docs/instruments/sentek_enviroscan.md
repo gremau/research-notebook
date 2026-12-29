@@ -1,4 +1,6 @@
-# Sentek EnviroSCAN profiles
+---
+title: Sentek EnviroSCAN profiles
+---
 
 These soil sensor profiles are inserted into a buried PVC tube to
 measure soil water content and salinity. The sensor profile assembly

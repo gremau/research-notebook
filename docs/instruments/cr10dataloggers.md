@@ -1,4 +1,6 @@
-# Campbell CR10 dataloggers
+---
+title: Campbell CR10 dataloggers
+---
 
 Notes on using a very old style datalogger from Campbell Scientific.
 This requires a bit more effort than newer dataloggers.

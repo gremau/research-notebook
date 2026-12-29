@@ -1,4 +1,6 @@
-# Testing for Normality
+---
+title: Testing for Normality
+---
 
 Many inferential statistical procedures require that data be normally
 distributed. Here are a few ways to check if this is the case.

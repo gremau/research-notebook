@@ -1,4 +1,6 @@
-# Version control with Git
+---
+title: Version control with Git
+---
 
 A distributed version control system.
 

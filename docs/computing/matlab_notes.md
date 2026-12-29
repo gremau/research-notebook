@@ -1,4 +1,6 @@
-# Matlab notes
+---
+title: MATLAB notes
+---
 
 Notes for using Matlab effectively for data analysis. **See also:**
 [General programming](programming.md), [Sensor data notes](sensordata_notes.md) pages

@@ -1,4 +1,6 @@
-# AWK Notes
+---
+title: AWK notes
+---
 
 [Awk](https://en.wikipedia.org/wiki/AWK) is a programming language that is great for manipulating and editing delimited text files, and it can be easily used in [shell scripts](shellscripts.md). There are a few different versions, one of which is usually present on UNIX-derived systems (Linux, MacOS).
 

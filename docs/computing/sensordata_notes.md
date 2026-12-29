@@ -1,4 +1,7 @@
-# Notes on working with sensor data
+---
+title: Sensor data notes
+description: Notes on working with sensor data
+---
 
 Collected tips for analyzing data in datalogger output files, SNOTEL
 site datasets, or other continuous timeseries data.

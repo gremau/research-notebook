@@ -1,4 +1,6 @@
-# MODIS NPP (MOD17)
+---
+title: MODIS NPP (MOD17)
+---
 
 It seems there are 2 versions of this product: 1) The original datasets produced by NASA, and 2) an improved version by the U. Montana NTSD group that reduces the amount of "cloud contamination" and improves the underlying climate dataset.
 

@@ -1,4 +1,6 @@
-# Snowmelt acceleration by dust deposition
+---
+title: Snowmelt acceleration by dust deposition
+---
 
 Artificial dust deposition on snow surfaces is hypothesized to lower the
 albedo of the snow surface, increase shortwave energy absorption, and

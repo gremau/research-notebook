@@ -1,4 +1,6 @@
-# Exetainer Injection Method
+---
+title: Exetainer Injection Method
+---
 
 This procedure is adapted from Nicole Trahan's and Andrew Moyes's
 procedures for measuring CO~2~ in exetainers returned to the lab.

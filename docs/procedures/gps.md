@@ -1,4 +1,6 @@
-# Georeferencing with GPS
+---
+title: Georeferencing with GPS
+---
 
 It is essential to know where things are - research locales and
 instrumentation, organisms or populations, geographic features, good

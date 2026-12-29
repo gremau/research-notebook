@@ -1,4 +1,6 @@
-# Measuring snowpack dust-loading
+---
+title: Measuring snowpack dust-loading
+---
 
 Many different samples from a snowpack can be returned to the lab. These
 are generally sampled on an ground-area or snow-volume basis, and the

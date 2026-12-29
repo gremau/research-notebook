@@ -1,4 +1,6 @@
-# Acid-washing soils to remove carbonates
+---
+title: Acid-washing soils to remove carbonates
+---
 
 1. This procedure should be done in a fume hood with safety glasses and gloves.
 2. Soil samples should be oven dry, homogenized, and finely ground.

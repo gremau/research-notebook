@@ -1,4 +1,6 @@
-# Python tips
+---
+title: Python notes
+---
 
 Python is a very powerful, high-level programming language that, when
 combined with some numerical, scientific, and plotting packages, makes a
