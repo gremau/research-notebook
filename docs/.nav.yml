@@ -1,7 +1,7 @@
 nav:
   - index.md
   - topicindex.md
-  - Data management: data_mgmt
+  - Data science: data_sci
   - Field & lab procedures: procedures
   - Instrumentation: instruments
   - Research projects: research_current
