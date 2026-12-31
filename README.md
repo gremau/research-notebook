@@ -26,14 +26,17 @@ research-notebook/
 
 The `index.md` file is the source for the HTML index, or landing page, of the website. The `zensical.toml` file is a TOML file that defines how the website is structured, the navigation system, and the rendering options that MkDocs uses to build the HTML and other files.
 
-## Related stuff
+## Formatting conventions
 
-???
+Some files here are published from Greg's personal [_notes repository](https://github.com/gremau/_notes). Formatting conventions used here are mostly similar to the conventions used there, but there are some exceptions. 
+
+- Folders and markdown files should be named in lowercase using dashes (hyphens) to separate words.
+- YAML frontmatter is used to define page properties like a title and description. Tags and and aliases from Obsidian probably won't work.
+- I don't usually use underscores at the start of folder names in THIS repository.
 
 ## Contributing
 
 If you want to contribute feel free to fork and send a pull request, file an issue, of email me.
-
 
 ## Building and deployment
 

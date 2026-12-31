@@ -17,7 +17,7 @@ characteristics (density, depth, tortuosity).
 
 In use at:
 
-* [Hidden Canyon](../research_archive/hiddencanyon_overview.md)
+* [Hidden Canyon](../research-archive/hiddencanyon_overview.md)
 
 ## Gas sampling inlets and installation
 

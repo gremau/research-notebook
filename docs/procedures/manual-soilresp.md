@@ -13,7 +13,7 @@ soil respiration chamber (LiCor 6400-09).
 
 In use at:
 
-* [Hidden Canyon](../_research_archive/hiddencanyon/hiddencanyon_overview.md)
+* [Hidden Canyon](../research-archive/hiddencanyon/hiddencanyon_overview.md)
 
 ## Collar installation
 

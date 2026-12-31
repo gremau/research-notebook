@@ -9,7 +9,7 @@ U.S. along with descriptive information about that forest.
 
 ### Related projects
 
-* The [SNOTEL soil climate project](../research_archive/snotel_soilclim_overview.md).
+* The [SNOTEL soil climate project](../research-archive/snotel_soilclim_overview.md).
 
 ## Hypotheses
 

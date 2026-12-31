@@ -10,7 +10,7 @@ speed and timing, infiltration of meltwater into soil, and plant
 transpiration. These aspects of snowpack dynamics and ecosystem response
 have high spatial and interannual variability.
 
-### Some research objectives
+## Some research objectives
 
 These experiments use artificial perturbations of the snowmelt cycle
 along with natural spatial and interannual variability to explore:

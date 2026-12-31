@@ -17,7 +17,7 @@ be analyzed in MATLAB and bad peaks can be dealt with there.
 
 **Used for:**
 
-* [Hidden Canyon soil respiration](../research_archive/hiddencanyon_overview.md) measurements (in winter)
+* [Hidden Canyon soil respiration](../research-archive/hiddencanyon_overview.md) measurements (in winter)
 
 (last revised on 120112 by Allison Chan)
 
