@@ -1,6 +1,4 @@
----
-title: Project index (out-of-date)
----
+# Project index (out-of-date)
 
 Each research project has its own directory. Within these
 project directories there are overview pages, methods pages (usually
@@ -8,25 +6,7 @@ site-specific methods), project logs, and results pages. Overview pages
 describe the project objectives, hypotheses, and research approach, and
 should link to all other pages in the project namespace.
 
-## Hidden Canyon ecohydrology
 
-* [Overview](hiddencanyon/overview.md)
-* Experimental design: [Snowmelt manipulation](hiddencanyon/snowmeltdesign.md), [Soil profiles](hiddencanyon/soilprofiles.md)
-* Methods: [Dust](westerndust.md), [Dust on snow](procedures/dustonsnow.md), [Snowpack sublimation](procedures/snowpacksublimation.md), [Xylem pressure](procedures/xylempressure.md), [Below-snow soil resp](procedures/belowsnow_soilresp.md), [Warm season resp](procedures/manual_soilresp.md), [Litter bags](procedures/litterbags.md)
-* Measurement logs: [Snowmelt](hiddencanyon/snowmeltlog_1.md), [Soil respiration](hiddencanyon/soilresplog_1.md), [Litter bags](hiddencanyon/litterbaglog_1.md)
-* [Hidden Canyon activity logs](hiddencanyon/sitedescription.md), [data
-analysis log](hiddencanyon/analysislog_1.md)
-
-## Western U.S. soil carbon cycling
-
-* [Overview](snotelC/overview.md)
-* Methods: [Protocol for SNOTEL visits](snotelC/fieldprotocol.md), [Initial sample processing](snotelC/sampleprocessing.md)
-* Logs: [SNOTEL visits](snotelC/log1.md), [Sample processing](snotelC/sampleprocessinglog_1.md), [Data analysis](snotelC/analysislog_1.md), [Sample processing tables](snotelC/sampletables.md).
-
-## Niwot girdling study (niwot_girdling/girdling)
-
-* Methods: [Data QC](niwot_girdling/data_qc.md), [Soil analysis](niwot_girdling/soilanalysis.md), [Soil extract 13C procedure](procedures/soilextract_13c.md)
-* [Activity log](niwot_girdling/activitylog_1.md)
 
 # Procedures
 

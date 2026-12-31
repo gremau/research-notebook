@@ -1,11 +1,11 @@
 nav:
   - index.md
   - topicindex.md
+  - Computing & software: computing
   - Data science & management: data_work
-  - Field & lab procedures: procedures
   - Instrumentation: instruments
-  - Research projects: research_current
-  - Software & computing: computing
+  - Procedures (field & lab): procedures
   - Quantitative methods: quantbio
-  - Archived research: research_archive
+  - Research projects: research_current
+  - ...Archived research: research_archive
   - "*"        # everything not listed above

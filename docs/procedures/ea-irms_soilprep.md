@@ -2,6 +2,11 @@
 title: Soil sample prep for EA-IRMS analysis
 ---
 
+!!! warning
+
+     This is a draft or incomplete procedure. Look for more up-to-date
+     information in Greg's local notes repository.
+
 This procedure describes the grinding and loading procedure for soils to
 be run in an EA-IRMS (Elemental Analyzer coupled to an Isotope Ratio
 Mass Spectrometer). This analysis gives carbon and nitrogen

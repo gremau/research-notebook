@@ -2,6 +2,11 @@
 title: Below-snow soil respiration
 ---
 
+!!! warning
+
+     This is a draft or incomplete procedure. Look for more up-to-date
+     information in Greg's local notes repository.
+
 Wintertime soil CO~2~ fluxes are measured below a snowpack using a
 diffusional measuremnt. Gas from the soil-snow interface is collected
 through a inlet and tubing system, tranferred into evacuated vials
@@ -12,7 +17,7 @@ characteristics (density, depth, tortuosity).
 
 In use at:
 
-* [Hidden Canyon](../hiddencanyon/soilresplog_1.md)
+* [Hidden Canyon](../research_archive/hiddencanyon_overview.md)
 
 ## Gas sampling inlets and installation
 

@@ -2,13 +2,18 @@
 title: Handheld soil respiration measurements
 ---
 
+!!! warning
+
+     This is a draft or incomplete procedure. Look for more up-to-date
+     information in Greg's local notes repository.
+
 Growing season soil CO~2~ fluxes are measured at respiration collars
 using the [Li-Cor 6400](../instruments/li-6400.md) and a handheld
 soil respiration chamber (LiCor 6400-09).
 
 In use at:
 
-* [Hidden Canyon](../hiddencanyon/soilresplog_1.md)
+* [Hidden Canyon](../_research_archive/hiddencanyon/hiddencanyon_overview.md)
 
 ## Collar installation
 
