@@ -2,7 +2,7 @@
 title: Home
 ---
 
-![Somewhere in New Mexico](media/bosqueapache.jpg)
+![Somewhere in New Mexico](assets/bosqueapache.jpg)
 
 # Research notebook
 

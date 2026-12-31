@@ -71,4 +71,4 @@ is derived from this scaled frequency (WC alone can also be sent).
 ### Edlog program
 
 
-[media/code/sentek_test_1.csi](media/code/sentek_test_1.csi) is a working program for measuring a Sentek probe with 4 sensors using a Campbell cr23x datalogger.
+[assets/code/sentek_test_1.csi](assets/code/sentek_test_1.csi) is a working program for measuring a Sentek probe with 4 sensors using a Campbell cr23x datalogger.

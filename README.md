@@ -16,7 +16,7 @@ This repository is structured as shown below:
 research-notebook/
 |-- docs/                       # The markdown documents
 |  |-- computing/               #   Computing notes
-|  |-- media/                   #   Images and other media for display
+|  |-- assets/                  #   Images and other media for display
 │  |-- .../                     #   (lots of other thematic subdirectories)
 |  `-- index.md                 #   The site's index or homepage
 |-- zensical.toml                  # The Zensical configuration file
