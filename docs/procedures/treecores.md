@@ -1,5 +1,6 @@
 ---
 title: Laboratory mounting of tree cores
+description: Preparing and taking data from tree cores
 ---
 
 - Reassemble the core on a sheet of white paper, making sure that the edges slot together.

@@ -1,5 +1,6 @@
 ---
 title: Preparation procedures for 14C analysis of Cocaine
+description: Graphitization of soils for AMS ^14^C analysis
 ---
 
 From Janet Hurley - last modified 090610

@@ -1,5 +1,6 @@
 ---
 title: Soil sample prep for EA-IRMS analysis
+description: Soil sample prep for EA-IRMS analysis at SIRFER
 ---
 
 !!! warning

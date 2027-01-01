@@ -1,5 +1,6 @@
 ---
 title: Acid-washing soils to remove carbonates
+description: Acid treatment of soils to remove carbonates
 ---
 
 1. This procedure should be done in a fume hood with safety glasses and gloves.

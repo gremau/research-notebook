@@ -1,5 +1,6 @@
 ---
 title: Exetainer Injection Method
+description: Measuring exetainer gas samples for CO~2~ and C isotopes
 ---
 
 This procedure is adapted from Nicole Trahan's and Andrew Moyes's

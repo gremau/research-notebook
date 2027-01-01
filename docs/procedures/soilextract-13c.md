@@ -1,5 +1,6 @@
 ---
 title: δ13C analysis of soil extracts
+description: δ13C analysis of soil extracts
 ---
 
 A method to measure the δ^13^C value of dissolved organic carbon in soil
