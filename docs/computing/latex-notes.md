@@ -25,16 +25,11 @@ The full TexLive (`texlive_full`) distribution is very big, so installing the su
 
 ## Citations
 
-Insert a citation with `cite{citationID}`, where `citationID` is the
-identifier in a BibTeX (.bib) bibliography file. The `.bib` is defined
-somewhere in the LaTeX file with `bibliography{~\user...\bibfile.bib}`.
+Insert a citation with `cite{citationID}`, where `citationID` is the identifier in a BibTeX (.bib) bibliography file. The `.bib` is defined somewhere in the LaTeX file with `bibliography{~\user...\bibfile.bib}`.
 
-There are other, improved implementations for citations, such as
-[natbib](http://www.ctan.org/tex-archive/macros/latex/contrib/natbib).
+There are other, improved implementations for citations, such as [natbib](http://www.ctan.org/tex-archive/macros/latex/contrib/natbib).
 
-Currently there is an error in the Zotero export filter for .bib files
-(parentheses and brackets are sometimes reversed when abbreviations and
-special characters are present). Open bibtex in vim and do:
+Currently there is an error in the Zotero export filter for .bib files (parentheses and brackets are sometimes reversed when abbreviations and special characters are present). Open bibtex in vim and do:
 
     :%s/)\}/\})/c
 
@@ -46,10 +41,7 @@ special characters are present). Open bibtex in vim and do:
 
 ## Making Tables
 
-It may be easier to make and format the table in a spreadsheet first, and some spreadsheets can export tables directly to LaTeX format.
-Gnumeric, and Libre Calc (using [Calc2LaTeX](http://calc2latex.sourceforge.net/)) do a decent job, but there will still be formatting to make it look nice.
-Table data can also be pasted into [this website](http://www.tablesgenerator.com/latex_tables) to generate latex formatted tables.
-Once you have some data to format into a LaTeX table, this is the traditional way to do it:
+It may be easier to make and format the table in a spreadsheet first, and some spreadsheets can export tables directly to LaTeX format. Gnumeric, and Libre Calc (using [Calc2LaTeX](http://calc2latex.sourceforge.net/)) do a decent job, but there will still be formatting to make it look nice. Table data can also be pasted into [this website](http://www.tablesgenerator.com/latex_tables) to generate latex formatted tables. Once you have some data to format into a LaTeX table, this is the traditional way to do it:
 
 ~~~{.latex}
 \begin{tabular}{|c|c|c|}
@@ -78,18 +70,14 @@ zab & rab & oof\\
 
 ## Mathematical typesetting
 
-TeX/LaTeX excels at this. Mathematical statements or formulas are
-generally placed between dollar signs. Here are a few resources:
+TeX/LaTeX excels at this. Mathematical statements or formulas are generally placed between dollar signs. Here are a few resources:
 
 * <http://www.math.uiuc.edu/~hildebr/tex/course/intro2.html>
 
 
 ## Comments, TODOs, and other document annotations
 
-Comments can be added to a Tex or latex document with the `%` signifying the
-beginning of a comment. If a document is reviewed by another and they
-add these types of comments, they will be picked up by a diff between
-the original and the patch.
+Comments can be added to a Tex or latex document with the `%` signifying the beginning of a comment. If a document is reviewed by another and they add these types of comments, they will be picked up by a diff between the original and the patch.
 
 ### A couple other ideas
 

@@ -5,7 +5,7 @@ title: IPython notes
 Assorted notes on using the ipython interactive shell. Official
 documentation is at <http://ipython.org>.
 
- **See also:** [General programming](programming.md), [Python notes](python_notes.md) pages.
+ **See also:** [General programming](programming.md), [Python notes](python-notes.md) pages.
 
 ## Basics
 

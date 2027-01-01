@@ -17,22 +17,13 @@ characteristics (density, depth, tortuosity).
 
 In use at:
 
-* [Hidden Canyon](../research-archive/hiddencanyon_overview.md)
+* [Hidden Canyon](../research-archive/hiddencanyon-overview.md)
 
 ## Gas sampling inlets and installation
 
-Gas from the soil-snow interface is collected in winter and spring using
-an inlet and tubing system. 10cm diameter cylindrical inlets covered on
-both ends with fine (50μm) mesh are placed on the soil surface in fall.
-Each inlet is tubed to a central location where measurement activities
-will not disturb the CO~2~ diffusion gradient near the inlet. Tubing is
-1/4 inch Eaton Synflex™ tubing. Tubing terminates with a sampling port
-fitted with a Swagelok stainless coupling and plug. THe coupling can be
-connected to a complementary fitting on the pump/sampling assembly.
-Inlets are located in what are intended to be spatially representative
-replications in each plot. Each [soil temperature/moisture profile](../hiddencanyon/soilprofiles.md) currently is associated
-with 3 inlets. There are thus 9 inlets each in the control and treatment
-plots in the [Hidden Canyon snowpack manipulation](../hiddencanyon/snowmeltdesign.md).
+Gas from the soil-snow interface is collected in winter and spring using an inlet and tubing system. 10cm diameter cylindrical inlets covered on both ends with fine (50μm) mesh are placed on the soil surface in fall. Each inlet is tubed to a central location where measurement activities will not disturb the CO~2~ diffusion gradient near the inlet. Tubing is 1/4 inch Eaton Synflex™ tubing. Tubing terminates with a sampling port fitted with a Swagelok stainless coupling and plug. The coupling can be connected to a complementary fitting on the pump/sampling assembly.
+
+At [Hidden Canyon](../research-archive/hiddencanyon-overview.md), inlets are located in what are intended to be spatially representative replications in each plot. Each soil temperature/moisture profile currently is associated with 3 inlets. There are thus 9 inlets each in the control and treatment plots in the Hidden Canyon snowpack manipulation.
 
 #### Pump time calculation
 

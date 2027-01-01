@@ -13,7 +13,7 @@ soil respiration chamber (LiCor 6400-09).
 
 In use at:
 
-* [Hidden Canyon](../research-archive/hiddencanyon/hiddencanyon_overview.md)
+* [Hidden Canyon](../research-archive/hiddencanyon-overview.md)
 
 ## Collar installation
 
@@ -40,7 +40,7 @@ they should be installed at least 12 hours prior to measurement.
   - Bring the probe AND its console
 - Notebook
 - Pen
-- Span gas tank - optional, see the notes in the [measurement procedure](..instruments/li-6400.md).
+- Span gas tank - optional, see the notes in the [measurement procedure](../instruments/li-6400.md).
 
 #### Making measurements with the LI-6400
 

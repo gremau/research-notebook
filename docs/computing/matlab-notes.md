@@ -2,8 +2,7 @@
 title: MATLAB notes
 ---
 
-Notes for using Matlab effectively for data analysis. **See also:**
-[General programming](programming.md), [Sensor data notes](sensordata_notes.md) pages
+Notes for using Matlab effectively for data analysis. **See also:** [General programming](programming.md), [Sensor data notes](../data-work/sensordata-notes.md) pages
 
 ## Installation on linux
 
@@ -17,10 +16,7 @@ then make a matlab.desktop file in /usr/share/applications/ that points to the i
 
 ## Put date ticklabels on an X-axis
 
-When plotting a timeseries it is often hard to tell when the data is
-from because it is easier to plot against a sequential or decimal day,
-rather than month, day, year, etc. This puts useful tickmarks and labels
-on a timeseries plot:
+When plotting a timeseries it is often hard to tell when the data is from because it is easier to plot against a sequential or decimal day, rather than month, day, year, etc. This puts useful tickmarks and labels on a timeseries plot:
 
 ~~~{.matlab}
 % datenum_h is a vector of sequential datenum days - divide up this series into 20 tickmarks

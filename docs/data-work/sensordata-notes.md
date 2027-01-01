@@ -3,17 +3,13 @@ title: Sensor data notes
 description: Notes on working with sensor data
 ---
 
-Collected tips for analyzing data in datalogger output files, SNOTEL
-site datasets, or other continuous timeseries data.
+Collected tips for analyzing data in datalogger output files, SNOTEL site datasets, or other continuous timeseries data.
 
- **See also:** [General programming](programming.md),
-        [Matlab tips](matlab_notes.md), and [Python
-        tips](python_notes.md) pages.
+ **See also:** [General programming](../computing/programming.md), [Matlab tips](../computing/matlab-notes.md), and [Python tips](../computing/python-notes.md) pages.
 
 ## Normalizing sensor timeseries
 
-I am experimenting with a number of ways to normalize the data from
-sensors:
+I am experimenting with a number of ways to normalize the data from sensors:
 
 * max-min normalization
 * minimum normalization
@@ -44,10 +40,7 @@ norm = (in - in_min);
 
 ## Creating decimal day arrays from datalogger output
 
-Campbell dataloggers typically give several date/time columns in a
-datlogger file (depending of output commands), a year, a sequential day
-(doy), and a 4 digit timestamp. Here is a way to convert that into a
-decimal day array:
+Campbell dataloggers typically give several date/time columns in a datlogger file (depending of output commands), a year, a sequential day (doy), and a 4 digit timestamp. Here is a way to convert that into a decimal day array:
 
 ~~~{.python}
 # create decimal day
@@ -64,9 +57,6 @@ dd_cum =(year_cum * 365) + dd
 
 ## Data filtering, interpolation, and moving window statistics
 
-Many techniques for filtering and smoothing timeseries data are
-explicitly mathematical using moving means, variances, standard
-deviations or other statistics.
+Many techniques for filtering and smoothing timeseries data are explicitly mathematical using moving means, variances, standard deviations or other statistics.
 
-See the [timeseries analysis page](../math/timeseries.md) for more,
-and for examples.
+See the [timeseries analysis page](../quantbio/timeseries.md) for more, and for examples.

@@ -77,7 +77,7 @@ If you are doing any agentic development (or vibe coding) you'll want to install
 
     curl -fsSL https://opencode.ai/install | bash
 
-. The script will install most of the pieces you need, and then you can start the agent, authenticate with your LLM provider from the terminal interface, and start prompting. Be aware that running an AI agent in the shell this way gives it full access to any software and files available from the shell. If there are sensitive files in the VM, or the VM mounts the local host machine (such as your work or personal laptop), be careful not to give the agent free reign. See the [sandboxing guide](sandboxing_ai.md) for more.
+. The script will install most of the pieces you need, and then you can start the agent, authenticate with your LLM provider from the terminal interface, and start prompting. Be aware that running an AI agent in the shell this way gives it full access to any software and files available from the shell. If there are sensitive files in the VM, or the VM mounts the local host machine (such as your work or personal laptop), be careful not to give the agent free reign. See the [sandboxing guide](sandboxing-ai.md) for more.
 
 ## Scripting this process
 

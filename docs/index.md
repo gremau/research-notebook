@@ -12,7 +12,7 @@ This is [Greg Maurer](https://greg.pronghorns.net)'s research notebook. It is fi
 
      All data, code, results, and interpretations are presented in raw, preliminary form. They have not been peer reviewed and are provided without guarantee of quality, accuracy, or safety.
 
-## Sections
+## Content sections
 
   - **Computing and software**: Notes about using computers and software for research. Configurations, administration, tips, and more.
   - **Data science & management**: Notes about environmental data management, data sources, quantitative analysis, statistics, etc.

@@ -30,11 +30,10 @@ These were found [here](https://www.cs.unc.edu/~stotts/COMP590-059-f24/robsrules
 
 ## Some techniques and conventions
 
-Notes about data analysis techniques/conventions, independent of
-language/interface.
+Notes about data analysis techniques/conventions, independent of language/interface.
 
-* [Sensor data notes](sensordata_notes.md) on working with continuous sensor timeseries (from dataloggers, SNOTEL sites, etc.)
-* [Data analysis workflow](data_analysis_workflow.md) - Notes on collecting, storing, and moving data through the analysis process.
+* [Sensor data notes](../data-work/sensordata-notes.md) on working with continuous sensor timeseries (from dataloggers, SNOTEL sites, etc.)
+* [Data analysis workflow](data-analysis-workflow.md) - Notes on collecting, storing, and moving data through the analysis process.
 
 
 ## Text editing and data file handling
@@ -44,10 +43,9 @@ language/interface.
 * A fairly complete [Vim commands cheatsheet](http://bullium.com/support/vim.html).
 * [The Vim tips wiki](http://vim.wikia.com/wiki/Vim_Tips_Wiki)
 * [Seven Habits](http://www.moolenaar.net/habits.html) for effective text editing.
-* [My Vim notes](vim_notes.md)
+* [My Vim notes](vim-notes.md)
 
-**An excellent general overview of text/data file handling** in  a Unix environment
-is provided by Unix for Poets, by Kenneth Ward Church. PDFs of this are all over the internet.
+**An excellent general overview of text/data file handling** in  a Unix environment is provided by Unix for Poets, by Kenneth Ward Church. PDFs of this are all over the internet.
 
 ### Other useful resources (including some on this wiki)
 
@@ -62,10 +60,7 @@ is provided by Unix for Poets, by Kenneth Ward Church. PDFs of this are all over
 
 ## Python
 
-Python is a high-level, open-source programming language that, when
-combined with some numerical, scientific, and plotting packages, makes a
-very powerful tool for scientific computing and data analysis (on par
-with Matlab). Useful Python extensions for scientific computing are:
+Python is a high-level, open-source programming language that, when combined with some numerical, scientific, and plotting packages, makes a very powerful tool for scientific computing and data analysis (on par with Matlab). Useful Python extensions for scientific computing are:
 
 * [NumPy](http://numpy.scipy.org/) - provides n-dimensional array objects and other useful numeric extensions to Python
 * [SciPy](http://www.scipy.org/) - provides a number of high-level mathematical tools for use in scientific computing (integration, optimization, fourier transforms...etc)
@@ -88,12 +83,11 @@ with Matlab). Useful Python extensions for scientific computing are:
 
 ### My Python notes
 
-Collected notes, tips, and tricks for using any of the Python tools
-above.
+Collected notes, tips, and tricks for using any of the Python tools above.
 
-* [General Python notes](python_notes.md) on debugging, code structure, and other aspects of development.
+* [General Python notes](python-notes.md) on debugging, code structure, and other aspects of development.
 * [Ipython](ipython.md)
-* [NumPy notes](numpy_notes.md) - Various notes on using the NumPy package.
+* [NumPy notes](numpy-notes.md) - Various notes on using the NumPy package.
 
 ### Other
 
@@ -102,21 +96,18 @@ above.
 
 ## MATLAB (and clones)
 
-[MATLAB](http://www.mathworks.com/products/matlab/) is a
-proprietary programming language and IDE that is widely used in
-scientific and engineering computing.
+[MATLAB](http://www.mathworks.com/products/matlab/) is a proprietary programming language and IDE that is widely used in scientific and engineering computing.
 
 ### Resources
 
 * [Official MathWorks documentation](http://www.mathworks.com/help/techdoc/)
 * [Function reference](http://www.mathworks.com/help/techdoc/ref/f16-6011.html)
 * [MATLAB Central](http://www.mathworks.com/matlabcentral/) - the official user/developer community, including a [file exchange](http://www.mathworks.com/matlabcentral/fileexchange/).
-* [My MATLAB notes](matlab_notes.md)
+* [My MATLAB notes](matlab-notes.md)
 
 ### Clones of Matlab
 
-There are a bunch of free/open-source clones of Matlab that have various
-levels of syntax compatibility.
+There are a bunch of free/open-source clones of Matlab that have various levels of syntax compatibility.
 
 * [GNU Octave](http://octave.org) - generally very compatible with Matlab, though some functions are missing.
 * [SciLab](http://www.scilab.org/)
@@ -125,28 +116,19 @@ levels of syntax compatibility.
 
 ## R
 
-R is a free, open-source software environment for statistical computing
-and graphics.
+R is a free, open-source software environment for statistical computing and graphics.
 
 * [R-project homepage](http://www.r-project.org/index.html)
 * [R manuals](http://cran.r-project.org/manuals.html)
 * [knitr](https://github.com/yihui/knitr#readme) - a nice report generating engine for R
-* [My R notes](r_notes.md)
+* [My R notes](r-notes.md)
 
 
 ## Math and Stats tools
 
-Many toolboxes are available, either standalone or in Python, R, and Matlab,
-for math and statistical applications. See the [math toolbox page](../math/toolboxes.md) page.
+Many toolboxes are available, either standalone or in Python, R, and Matlab, for math and statistical applications. See the [math toolbox page](../quantbio/toolboxes.md) page.
 
 
 ## Testing data analysis functions
 
-Code used in data analysis can perform fairly complex operations on
-datasets and generate output that may be significantly changed from the
-original data. The code itself can also be fairly complex and its actual
-function may be difficult to discern just by reading the code or looking
-at the data. It is important to verify that the result of running this
-code is what is expected and that the output is accurate. Writing test
-functions that call data analysis code and analyze their output is a
-useful way to do this.
+Code used in data analysis can perform fairly complex operations on datasets and generate output that may be significantly changed from the original data. The code itself can also be fairly complex and its actual function may be difficult to discern just by reading the code or looking at the data. It is important to verify that the result of running this code is what is expected and that the output is accurate. Writing test functions that call data analysis code and analyze their output is a useful way to do this.

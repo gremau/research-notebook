@@ -2,18 +2,17 @@
 title: Python notes
 ---
 
-Python is a very powerful, high-level programming language that, when
-combined with some numerical, scientific, and plotting packages, makes a
-very powerful tool for scientific computing and data analysis (similar
-to Matlab). Useful python extensions for this application are
-[NumPy](http://numpy.scipy.org/),
-[SciPy](http://www.scipy.org/),
-[Matplotlib](http://matplotlib.sourceforge.net/),
-[IPython](http://ipython.org/), and
-[SciKits](http://scikits.appspot.com/scikits). This page
-collects some general tips on developing Python code.
+Python is a very powerful, high-level programming language that, when combined with some numerical, scientific, and plotting packages, makes a very powerful tool for scientific computing and data analysis (similar to Matlab). Useful python extensions for this application are
 
- **See also:** [NumPy notes](numpy_notes.md), the [IPython page](ipython.md), and the Python section of [the general programming page](programming.md).
+- [NumPy](http://numpy.scipy.org/),
+- [SciPy](http://www.scipy.org/),
+- [Matplotlib](http://matplotlib.sourceforge.net/),
+- [IPython](http://ipython.org/), and
+- [SciKits](http://scikits.appspot.com/scikits). 
+
+This page collects some general tips on developing Python code.
+
+ **See also:** [NumPy notes](numpy-notes.md), the [IPython page](ipython.md), and the Python section of [the general programming page](programming.md).
 
 ## Installing Python packages
 
@@ -25,17 +24,12 @@ Conda is the package manager and `conda install <package-name> will install pack
 
 The anaconda distribution also includes pandoc, which plays well with the system Tex distribution.
 
-The main Python package repository is [PyPI](http://pypi.python.org)
-(the Python Package Index) and installation from PyPI is generally done
-using [`pip`](https://pip.pypa.io/en/latest/)
+The main Python package repository is [PyPI](http://pypi.python.org) (the Python Package Index) and installation from PyPI is generally done using [`pip`](https://pip.pypa.io/en/latest/)
 
 
 ## The datetime module
 
-Python's *datetime* module suplies the core functionality for handling
-datetime objects. Descriptions of its core classes, and their attribute
-and methods are briefly covered below, or see Python's more extensive
-[Datetime library reference](http://docs.python.org/library/datetime.html).
+Python's *datetime* module suplies the core functionality for handling datetime objects. Descriptions of its core classes, and their attribute and methods are briefly covered below, or see Python's more extensive [Datetime library reference](http://docs.python.org/library/datetime.html).
 
 * `dt.date(year, month, day)`
   * `dt.date.min` and `dt.date.max` give the minimum and maximum possible dates
@@ -57,12 +51,7 @@ and methods are briefly covered below, or see Python's more extensive
 
 ### Using strptime()and strftime()
 
-The datetime.strptime() class method creates a datetime object from a
-string representing a date and time and a corresponding format string.
-date.strftime(format) returns a string representing the date, controlled
-by an explicit format string. To format these inputs and outputs use the
-"%field" formatting codes. A list of the codes is
-[here](http://docs.python.org/library/datetime.html#strftime-strptime-behavior)
+The datetime.strptime() class method creates a datetime object from a string representing a date and time and a corresponding format string. date.strftime(format) returns a string representing the date, controlled by an explicit format string. To format these inputs and outputs use the "%field" formatting codes. A list of the codes is [here](http://docs.python.org/library/datetime.html#strftime-strptime-behavior)
 
 
 ## Debugging code
@@ -131,27 +120,19 @@ pdb.pm()
 
 #### IPdb
 
-The IPython shell has its on debugging module, similar to Python's. See
-the [IPython page](procedures/ipython) for more.
+The IPython shell has its on debugging module, similar to Python's. See the [IPython page](procedures/ipython) for more.
 
 #### Code.interact()
 
-`code.interact()` stops execution and gives you an interactive console to
-examine the current state of your program. To use this function, simply
-embed the following at the line were you want the console to start:
+`code.interact()` stops execution and gives you an interactive console to examine the current state of your program. To use this function, simply embed the following at the line were you want the console to start:
 
     import code; code.interact(local=locals())
 
-The resulting console inherits the local scope of the line on which
-code.interact() is called. This enables you to check the current state
-of your program to understand its behavior and make any necessary
-corrections.
+The resulting console inherits the local scope of the line on which code.interact() is called. This enables you to check the current state of your program to understand its behavior and make any necessary corrections.
 
 ### Logging
 
-Python has a logging module that allows the collection of various log
-messages from within a running program. To start logging debug messages
-it must be imported and configured to log DEBUG level messages:
+Python has a logging module that allows the collection of various log messages from within a running program. To start logging debug messages it must be imported and configured to log DEBUG level messages:
 
 ~~~
 import logging

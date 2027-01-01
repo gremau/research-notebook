@@ -1,26 +1,18 @@
 # NumPy notes
 
-NumPy gives array classes and other tools useful in data analysis.
-Official documentation is [here](http://docs.scipy.org/doc/).
+NumPy gives array classes and other tools useful in data analysis. Official documentation is [here](http://docs.scipy.org/doc/).
 
- **See also:** [Python notes](python_notes.md), [General programming](programming.md) pages.
+ **See also:** [Python notes](python-notes.md), [General programming](programming.md) pages.
 
 ## Date/time objects and arrays
 
 ### Python *datetime* module
 
-Python's *datetime* module suplies the core functionality for handling datetime objects. Descriptions of its core classes, and their attribute and methods are briefly covered [here](python_notes.md), or see Python's more extensive [Datetime library reference](http://docs.python.org/library/datetime.html).
+Python's *datetime* module suplies the core functionality for handling datetime objects. Descriptions of its core classes, and their attribute and methods are briefly covered [here](python-notes.md), or see Python's more extensive [Datetime library reference](http://docs.python.org/library/datetime.html).
 
 #### Input/output datetime arrays with NumPy
 
-The datetime.strptime() class method creates a datetime object from a
-string representing a date and time and a corresponding format string.
-date.strftime(format) returns a string representing the date, controlled
-by an explicit format string. To format these inputs and outputs use the
-"%field" formatting codes. A list of the codes is
-[here](http://docs.python.org/library/datetime.html#strftime-strptime-behavior).
-When reading a datafile, a column of formatted dates can be read in in
-the following way. 
+The datetime.strptime() class method creates a datetime object from a string representing a date and time and a corresponding format string. date.strftime(format) returns a string representing the date, controlled by an explicit format string. To format these inputs and outputs use the "%field" formatting codes. A list of the codes is [here](http://docs.python.org/library/datetime.html#strftime-strptime-behavior). When reading a datafile, a column of formatted dates can be read in in the following way. 
 
 ~~~{.python}
 # First define a function that converts the formatted date to a datetime object
@@ -41,17 +33,11 @@ New in NumPy 1.7 is a core datatype for datetime objects called `datetime64`. It
 
 ## Masking invalid/missing values in arrays
 
-One of the biggest tasks in getting data ready for analysis is
-identifying and "masking" data values that are missing or invalid for
-some reason. These values can be handled in Numpy arrays using a number
-of approaches.
+One of the biggest tasks in getting data ready for analysis is identifying and "masking" data values that are missing or invalid for some reason. These values can be handled in Numpy arrays using a number of approaches.
 
 #### Index arrays
 
-Numpy arrays can always be indexed with other NumPy arrays (as long as
-they have valid indices). If the index number of bad or missing data is
-known, the array can always be indexed using another numpy array that
-excludes the indices of invalid data.
+Numpy arrays can always be indexed with other NumPy arrays (as long as they have valid indices). If the index number of bad or missing data is known, the array can always be indexed using another numpy array that excludes the indices of invalid data.
 
 ~~~{.python}
 In [0]: arange(10,1,-1)
@@ -69,10 +55,7 @@ In [3]: x[array([0, 1, 2, 3, 4, 5])]
 Out[3]: array([10, 9, 8, 7, 6, 5])
 ~~~
 
-Boolean arrays can also be used to index data arrays.
-A boolean array of the same dimension as the data array is created by
-applying a logical statement. This boolean array can then be used as an
-index.
+Boolean arrays can also be used to index data arrays. A boolean array of the same dimension as the data array is created by applying a logical statement. This boolean array can then be used as an index.
 
 ~~~{.python}
 In [4]: test = x>=5
@@ -90,8 +73,7 @@ More on using boolean index arrays [here](http://docs.scipy.org/doc/numpy/user/b
 
 #### Nan values
 
-Adding Nan to an array can mask or mark invalid values, and these values
-can then be left out of calculations in various ways.
+Adding Nan to an array can mask or mark invalid values, and these values can then be left out of calculations in various ways.
 
 ~~~{.python}
 #change bad decagon sm sensor data (-6999) to nan
@@ -114,12 +96,7 @@ In [3]: isnan(b)
 Out[3]: array([False, False, True, False, False, False, False, False, False, False], dtype=bool)
 ~~~
 
-It is important to note that in most calculations on an an array
-containing Nan values, the Nan value will be propagated to the result.
-This can be avoided by using boolean arrays (such as from *isnan*) to
-remove Nan values from the calculation. There are also a number of
-functions that will perform operations on an array while leaving out nan
-values (**nansum(), nanmax(), nanmin(), etc.**).
+It is important to note that in most calculations on an an array containing Nan values, the Nan value will be propagated to the result. This can be avoided by using boolean arrays (such as from *isnan*) to remove Nan values from the calculation. There are also a number of functions that will perform operations on an array while leaving out nan values (**nansum(), nanmax(), nanmin(), etc.**).
 
 ~~~{.python}
 In [4]: sum(b)
@@ -137,16 +114,7 @@ Out[6]: 43.0
 
 #### Masked Arrays
 
-Masked arrays are a separate module that must be imported (numpy.ma).
-This module allows creation of masked arrays that consist of an ndarray
-and a boolean "mask" array of the same dimensions. Data (in the ndarray)
-that is marked with a False value in the boolean mask are considered
-valid, while True values denote a missing or invalid value. Operations
-on the masked array (np.sum, np.mean, etc) don't take the invalid data
-into account. In this sense it is similar to using a logical test array
-to mask values in Matlab, but once the mask is created, the masked array
-can be used like a normal array (without continual explicit use of the
-mask).
+Masked arrays are a separate module that must be imported (numpy.ma). This module allows creation of masked arrays that consist of an ndarray and a boolean "mask" array of the same dimensions. Data (in the ndarray) that is marked with a False value in the boolean mask are considered valid, while True values denote a missing or invalid value. Operations on the masked array (np.sum, np.mean, etc) don't take the invalid data into account. In this sense it is similar to using a logical test array to mask values in Matlab, but once the mask is created, the masked array can be used like a normal array (without continual explicit use of the mask).
 
 ~~~{.python} 
 
@@ -165,11 +133,7 @@ Out[10]: masked_array(data = [0.0 1.0 -- 3.0 4.0 5.0 6.0 7.0 8.0 9.0],
     mask = [False False  True False False False False False False False], fill_value = 1e+20)
 ~~~
 
-Once the masked array is created, the data and the mask are both
-accessible using the built in attributes **.data** and
-**.mask**. **ANY** functions and methods that operate on arrays
-operate the same on masked arrays, but the masked values are left out of
-the calculation.
+Once the masked array is created, the data and the mask are both accessible using the built in attributes **.data** and **.mask**. **ANY** functions and methods that operate on arrays operate the same on masked arrays, but the masked values are left out of the calculation.
 
 ~~~{.python}
 In [11]: c.data
@@ -194,8 +158,7 @@ In [15]: sum(c.data)
 Out[15]: nan
 ~~~
 
-There are other ways to construct masked arrays, notably `masked_where` and its aliases (`masked_greater`, `masked_equal`, `masked_inside`, etc). In addition,
-the masked or unmasked data can be accessed using the mask itself (or `!mask`). 
+There are other ways to construct masked arrays, notably `masked_where` and its aliases (`masked_greater`, `masked_equal`, `masked_inside`, etc). In addition, the masked or unmasked data can be accessed using the mask itself (or `!mask`). 
 
 ~~~{.python}
 In [16]: d = ma.masked_where(a>=5, b)
@@ -223,7 +186,6 @@ Lots more info on working with masked arrays: [Masked arrays in the NumPy Refere
 
 #### NA-Masked arrays
 
-There is a new NA-masked array introduced in Numpy 1.7 that puts
-NA-masking directly in the core (instead of a separate module).
+There is a new NA-masked array introduced in Numpy 1.7 that puts NA-masking directly in the core (instead of a separate module).
 
 Details [here](http://docs.scipy.org/doc/numpy/reference/arrays.maskna.html).
